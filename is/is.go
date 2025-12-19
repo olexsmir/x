@@ -8,6 +8,7 @@ import (
 	"testing"
 )
 
+// Equal asserts that two values are equal.
 func Equal[T any](tb testing.TB, expected, got T) {
 	tb.Helper()
 
@@ -16,6 +17,11 @@ func Equal[T any](tb testing.TB, expected, got T) {
 	}
 }
 
+// Err asserts error conditions with flexible expected values:
+//   - nil: asserts no error occurred
+//   - string: asserts error message contains the string
+//   - error: asserts errors.Is matches
+//   - reflect.Type: asserts errors.As succeeds
 func Err(tb testing.TB, got error, expected any) {
 	tb.Helper()
 
