@@ -17,6 +17,15 @@ func Equal[T any](tb testing.TB, expected, got T) {
 	}
 }
 
+// NotEqual asserts that two values are not equal.
+func NotEqual[T any](tb testing.TB, expected, got T) {
+	tb.Helper()
+
+	if areEqual(expected, got) {
+		tb.Errorf("expected values to be different, but both are: %#v", got)
+	}
+}
+
 // Err asserts error conditions with flexible expected values:
 //   - nil: asserts no error occurred
 //   - string: asserts error message contains the string
