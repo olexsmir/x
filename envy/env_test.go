@@ -67,7 +67,7 @@ func TestGetOrDefault(t *testing.T) {
 		is.Equal(t, "asdf", envy.GetOrDefault(env, "asdf"))
 	})
 
-	t.Run("string, unset", func(t *testing.T) {
+	t.Run("string, set", func(t *testing.T) {
 		t.Setenv(env, "test")
 		is.Equal(t, "test", envy.GetOrDefault(env, "asdf"))
 	})
