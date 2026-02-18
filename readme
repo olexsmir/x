@@ -1,0 +1,9 @@
+x
+-
+
+Set of packages that I often copy-paste into my new projects.
+
+- is - simple assertion library for tests
+- envy - type-safe os.Getenv with default values
+
+This repo is MIT Licensed
