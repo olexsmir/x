@@ -6,5 +6,6 @@ Set of packages that I often copy-paste into my new projects.
 - is - simple assertion library for tests
 - envy - type-safe os.Getenv with default values
 - reqid - http middleware that add request id header and sets it in context
+- ratelimit - http middleware that rate limits http, duh
 
 This repo is MIT Licensed
