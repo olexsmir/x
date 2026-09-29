@@ -19,7 +19,7 @@ import (
 	"sync"
 	"time"
 
-	"olexsmir.xyz/x/ratelimit/internal/time/rate"
+	"olexsmir.xyz/x/http/ratelimit/internal/time/rate"
 )
 
 type (
