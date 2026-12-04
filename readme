@@ -6,6 +6,7 @@ Set of packages that I often copy-paste into my new projects.
 - is - simple assertion library for tests
 - envy - type-safe os.Getenv with default values
 - semver - utils for working with semantic versions
+- flag - go's flag package, but with unix style flags(`--long`, `-s`)
 - http/reqid - http middleware that add request id header and sets it in context
 - http/ratelimit - http middleware that rate limits http, duh
 
