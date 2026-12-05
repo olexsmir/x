@@ -1,6 +1,7 @@
 // Copyright 2022 The Go Authors. All rights reserved.
 // Use of this source code is governed by a BSD-style
-// license that can be found in the LICENSE file.
+// license that can be found in the LICENSE.go-bsd file at the module root.
+// This file is derived from the Go project and has been modified.
 
 package rate
 
